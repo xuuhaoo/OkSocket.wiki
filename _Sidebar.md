@@ -8,7 +8,6 @@
 ## Client
 * [Connection](https://github.com/xuuhaoo/OkSocket/wiki/Connection)
 * [Disconnection](https://github.com/xuuhaoo/OkSocket/wiki/Disconnection)
-* [Reconnecting](https://github.com/xuuhaoo/OkSocket/wiki/Reconnecting)
 * [Configurable](https://github.com/xuuhaoo/OkSocket/wiki/Configurable)
 * [Sending Data](https://github.com/xuuhaoo/OkSocket/wiki/Sending-Data)
 * [Receiving Data](https://github.com/xuuhaoo/OkSocket/wiki/Receiving-Data)
