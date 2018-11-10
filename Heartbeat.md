@@ -22,7 +22,9 @@ private IConnectionManager mManager;
 private PulseData mPulseData = new PulseData;
 @Override
 public void onSocketConnectionSuccess(ConnectionInfo info, String action) {
-     //Chain programming call. Set heartbeat data for the heartbeat manager. A connection only has a heartbeat manager, so the data is set only once. If disconnected, please set it again.
+     //Chain programming call. Set heartbeat data for the heartbeat manager. 
+     //A connection only has a heartbeat manager, so the data is set only once. 
+     //If disconnected, please set it again.
      OkSocket.open(info)
      	.getPulseManager()
      	.setPulseSendable(mPulseData)
