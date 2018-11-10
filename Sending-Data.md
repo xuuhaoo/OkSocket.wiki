@@ -18,11 +18,12 @@ public class TestSendData implements ISendable {
     @Override
     public byte[] parse() {
     	//Build the byte array according to the server's parsing rules
-        byte[] body = str.getBytes(Charset.defaultCharset());
-        ByteBuffer bb = ByteBuffer.allocate(4 + body.length);
+        byte[] payload = str.getBytes(Charset.defaultCharset());
+        //4 is package header fixed length and payload length
+        ByteBuffer bb = ByteBuffer.allocate(4 + payload.length);
         bb.order(ByteOrder.BIG_ENDIAN);
-        bb.putInt(body.length);
-        bb.put(body);
+        bb.putInt(payload.length);
+        bb.put(payload);
         return bb.array();
     }
 }
@@ -31,7 +32,7 @@ public class TestSendData implements ISendable {
 private IConnectionManager mManager;
 //...Omit the connection and set the associated code for the callback...
 @Override
-public void onSocketConnectionSuccess(Context context, ConnectionInfo info, String action) {
+public void onSocketConnectionSuccess(ConnectionInfo info, String action) {
      //Chain programming call
      OkSocket.open(info)
      	.send(new TestSendData());
