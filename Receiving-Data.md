@@ -1,5 +1,6 @@
 * The OkSocket receiving data need a specific format, and the library provides the interface for modifying the reading protocol. See Detail [Receiving Protocol](https://github.com/xuuhaoo/OkSocket/wiki/Receiving-Protocol)
 
+```java
 //...After the parsing header is properly set...
 @Override
 public void onSocketReadResponse(Context context, ConnectionInfo info, String action, OriginalData data) {
