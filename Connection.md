@@ -17,7 +17,7 @@ manager.connect();
 IConnectionManager manager = OkSocket.open(info);
 manager.registerReceiver(new SocketActionAdapter(){
 	@Override
-	public void onSocketConnectionSuccess(Context context, ConnectionInfo info, String action) {
+	public void onSocketConnectionSuccess(ConnectionInfo info, String action) {
 	 Toast.makeText(context, "The connection is successful", LENGTH_SHORT).show();
 	}
 });
