@@ -1,5 +1,5 @@
 * The OkSocket receiving data need a specific format, and the library provides the interface for modifying the reading protocol. See below for the default reading protocol we provided.
-![img](https://github.com/xuuhaoo/OkSocket/blob/master/payload_explain.png?raw=true)
+![img](https://github.com/xuuhaoo/OkSocket/blob/master/payload_explain_en.png?raw=true)
 * As above, the headers is 4 bytes of type int, the int value identifies the inclusions the length of the payload, this is the default setting, if you want to custom package header please according to the following method.
 
 ### For Client
