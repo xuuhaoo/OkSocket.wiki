@@ -2,11 +2,11 @@
 ![img](https://github.com/xuuhaoo/OkSocket/blob/master/payload_explain.png?raw=true)
 * As above, the headers is 4 bytes of type int, the int value identifies the inclusions the length of the payload, this is the default setting, if you want to custom package header please according to the following method.
 
-#### For Client
+### For Client
 ```java
 //Set the custom parsing protocol
-OkSocketOptions.Builder okOptionsBuilder = new OkSocketOptions.Builder();
-okOptionsBuilder.setReaderProtocol(new IReaderProtocol() {
+OkSocketOptions.Builder clientOptions = new OkSocketOptions.Builder();
+clientOptions.setReaderProtocol(new IReaderProtocol() {
     @Override
     public int getHeaderLength() {
     	/* 
@@ -29,13 +29,18 @@ okOptionsBuilder.setReaderProtocol(new IReaderProtocol() {
         return /*payload length except fixed header length*/;
     }
 });
-//Set the modified parameter to the connection manager
-mManager.option(okOptionsBuilder.build());
+//Set the new options to connection manager
+mClientManager.option(clientOptions.build());
 
+```
+#### For Server
+```java
+//Set the custom parsing protocol
+OkServerOptions.Builder serverOptions = new OkServerOptions.Builder();
+serverOptions.setReaderProtocol(new IReaderProtocol() {
+   //......As same as client definition
+});
+//Set the new options to server manager when you call the listen() method
+mServerManager.listen(serverOptions.build());
 
-//...After the parsing header is properly set...
-@Override
-public void onSocketReadResponse(Context context, ConnectionInfo info, String action, OriginalData data) {
-    //Follow the above rules, this callback can be normal received the data returned from the server, the data in the OriginalData, for byte [] array, the array data already processed byte sequence problem, can be used in the ByteBuffer directly
-}
 ```
