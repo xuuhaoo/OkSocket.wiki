@@ -1,4 +1,4 @@
-* The OkSocket receiving data need a specific format, and the library provides the interface for modifying the reading protocol. See Detail [Receiving Protocol](https://github.com/xuuhaoo/OkSocket/wiki/Receiving-Protocol)
+* The OkSocket receiving data need a specific format, and the library provides the interface for modifying the reading protocol. See [Receiving Protocol](https://github.com/xuuhaoo/OkSocket/wiki/Receiving-Protocol)
 
 ```java
 //...After the parsing header is properly set...
