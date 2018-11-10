@@ -1,5 +1,5 @@
 ## Getting Started
-* [How to Debug](https://github.com/onevcat/Kingfisher/wiki/Getting-Started-with-Kingfisher)
+* [How to Debug](https://github.com/xuuhaoo/OkSocket/wiki/How-to-Debug)
 * [Send Data](https://github.com/onevcat/Kingfisher/wiki/Installation-Guide)
 * [Receive Data Sheet](https://github.com/onevcat/Kingfisher/wiki/Cheat-Sheet)
 * [Protocol](http://onevcat.github.io/Kingfisher/)
