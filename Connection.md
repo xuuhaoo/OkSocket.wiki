@@ -22,7 +22,7 @@ manager.registerReceiver(new SocketActionAdapter(){
 	}
 });
 // You should call the connect() method at the end. 
-// Otherwise maybe you could'nt receive the connection callback.
+// Otherwise you maybe could'nt receive the connection callback.
 manager.connect();
 ```
 > ATTENTION: You should call the `unRegisterReceiver()` method when `Activity` OR  `Service` destroy.
