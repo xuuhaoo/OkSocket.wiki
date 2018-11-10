@@ -1,6 +1,6 @@
+* Define the data structure to be sent 
+
 ```java
-//Class A:
-//...Define the data structure to be sent...
 public class TestSendData implements ISendable {
 	private String str = "";
 
@@ -27,8 +27,10 @@ public class TestSendData implements ISendable {
         return bb.array();
     }
 }
+```
+* Send data through the manager
 
-//Class B:
+```java
 private IConnectionManager mManager;
 //...Omit the connection and set the associated code for the callback...
 @Override
