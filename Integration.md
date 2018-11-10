@@ -1,4 +1,4 @@
-### Gradle Configuration
+### Gradle Integration
 * <font size=2>Add the following configuration to the build.gradle file under the project project.</font>
     
 ```groovy
@@ -19,7 +19,7 @@ dependencies {
 }
 ```
 
-### Maven Configuration
+### Maven Integration
 ```xml
 <!--Basic Socket client functionality-->
 <dependency>
