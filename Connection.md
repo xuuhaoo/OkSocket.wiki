@@ -21,7 +21,8 @@ manager.registerReceiver(new SocketActionAdapter(){
 	 Toast.makeText(context, "The connection is successful", LENGTH_SHORT).show();
 	}
 });
-// you should call the connect() method at the end. Otherwise maybe you could'nt receive the connection callback.
+// You should call the connect() method at the end. 
+// Otherwise maybe you could'nt receive the connection callback.
 manager.connect();
 ```
 > ATTENTION: You should call the `unRegisterReceiver()` method when `Activity` OR  `Service` destroy.
