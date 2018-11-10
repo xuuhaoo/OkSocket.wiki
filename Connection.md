@@ -5,7 +5,8 @@
 //Connection parameter Settings (IP, port number), which is also a unique identifier for a connection. 
 ConnectionInfo info = new ConnectionInfo("104.238.184.237", 8080);
 //Call OkSocket open() the channel for this connection, and the physical connections will be connected.
-OkSocket.open(info).connect();
+IConnectionManager manager = OkSocket.open(info);
+manager.connect();
 ```
 * ConnectionManager is mainly responsible for the Socket connection, disconnect, send the message, heartbeat management, etc. It is the one of importent object you need to care about.
 
@@ -13,7 +14,7 @@ OkSocket.open(info).connect();
 * <font size=2>Registered Socket channel listener, each Socket channel listener in isolation from each other, so if in a project, to connect multiple Socket channel, need to be registered in each Socket channel listeners own connections, connection listener OkSocket library is the only way to interact with the caller</font>
 
 ```java
-//After obtaining the connection manager from the above method...
+IConnectionManager manager = OkSocket.open(info);
 manager.registerReceiver(new SocketActionAdapter(){
 	@Override
 	public void onSocketConnectionSuccess(Context context, ConnectionInfo info, String action) {
