@@ -12,6 +12,7 @@
 * [Configurable](https://github.com/xuuhaoo/OkSocket/wiki/Configurable)
 * [Sending Data](https://github.com/xuuhaoo/OkSocket/wiki/Sending-Data)
 * [Receiving Data](https://github.com/xuuhaoo/OkSocket/wiki/Receiving-Data)
+* [Heartbeat](https://github.com/xuuhaoo/OkSocket/wiki/Heartbeat
 
 ## Server
 * [Listening The Connection](https://github.com/xuuhaoo/OkSocket/wiki/)
