@@ -3,5 +3,6 @@ During the development of the program, it is often encountered that no message i
 ```java
    //you can put this code as following anywhere you want.
    OkSocketOptions.setIsDebug(true);
-   //When you add this code, you will see the log for client.
+   OkServerOptions.setIsDebug(true);
+   //When you add this code, you will see the log for client and server.
 ```
