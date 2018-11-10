@@ -40,7 +40,7 @@ private IConnectionManager mManager;
 //When the client receives the message
 @Override
 public void onSocketReadResponse(ConnectionInfo info, String action, OriginalData data) {
-	if(mManager != null && It's the heartbeat return package){
+	if(mManager != null && /*It's the heartbeat return package*/){
 		//Whether it is a heartbeat return package, 
                 //you need to resolve the data returned by the server to know
 		//Feed dog
