@@ -21,7 +21,7 @@ public class PulseData implements IPulseSendable {
 private IConnectionManager mManager;
 private PulseData mPulseData = new PulseData;
 @Override
-public void onSocketConnectionSuccess(Context context, ConnectionInfo info, String action) {
+public void onSocketConnectionSuccess(ConnectionInfo info, String action) {
      //Chain programming call. Set heartbeat data for the heartbeat manager. A connection only has a heartbeat manager, so the data is set only once. If disconnected, please set it again.
      OkSocket.open(info)
      	.getPulseManager()
@@ -37,7 +37,7 @@ public void onSocketConnectionSuccess(Context context, ConnectionInfo info, Stri
 private IConnectionManager mManager;
 //When the client receives the message
 @Override
-public void onSocketReadResponse(Context context, ConnectionInfo info, String action, OriginalData data) {
+public void onSocketReadResponse(ConnectionInfo info, String action, OriginalData data) {
 	if(mManager != null && It's the heartbeat return package){
 		//Whether it is a heartbeat return package, you need to resolve the data returned by the server to know
 		//Feed dog
