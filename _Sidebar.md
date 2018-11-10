@@ -1,8 +1,8 @@
 ## Getting Started
-* [Getting Started with Kingfisher](https://github.com/onevcat/Kingfisher/wiki/Getting-Started-with-Kingfisher)
-* [Install Kingfisher](https://github.com/onevcat/Kingfisher/wiki/Installation-Guide)
-* [Cheat Sheet](https://github.com/onevcat/Kingfisher/wiki/Cheat-Sheet)
-* [API Reference](http://onevcat.github.io/Kingfisher/)
+* [Getting Started with Oksocket](https://github.com/onevcat/Kingfisher/wiki/Getting-Started-with-Kingfisher)
+* [Send Data](https://github.com/onevcat/Kingfisher/wiki/Installation-Guide)
+* [Receive Data Sheet](https://github.com/onevcat/Kingfisher/wiki/Cheat-Sheet)
+* [Protocol](http://onevcat.github.io/Kingfisher/)
 
 ## Migration Guide
 * [3.0 Migration Guide](https://github.com/onevcat/Kingfisher/wiki/Kingfisher-3.0-Migration-Guide)
