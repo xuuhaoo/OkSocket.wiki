@@ -41,7 +41,8 @@ private IConnectionManager mManager;
 @Override
 public void onSocketReadResponse(ConnectionInfo info, String action, OriginalData data) {
 	if(mManager != null && It's the heartbeat return package){
-		//Whether it is a heartbeat return package, you need to resolve the data returned by the server to know
+		//Whether it is a heartbeat return package, 
+                //you need to resolve the data returned by the server to know
 		//Feed dog
 	    mManager.getPulseManager().feed();
 	}
@@ -56,7 +57,8 @@ private IConnectionManager mManager;
 mManager = OkSocket.open(info);
 if(mManager != null){
 	PulseManager pulseManager = mManager.getPulseManager();
-	//Manually trigger a heartbeat (mainly used for situations requiring manual control of trigger timing)
+	//Manually trigger a heartbeat 
+        //(mainly used for situations requiring manual control of trigger timing)
 	pulseManager.trigger();
 }
 ```
