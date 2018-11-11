@@ -14,14 +14,14 @@
 * [Heartbeat](https://github.com/xuuhaoo/OkSocket/wiki/Heartbeat)
 
 ## Server
-* [Listening The Connection](https://github.com/xuuhaoo/OkSocket/wiki/)
-* [Send Data To Client](https://github.com/xuuhaoo/OkSocket/wiki/)
-* [Received Data From Client](https://github.com/xuuhaoo/OkSocket/wiki/)
-* [Name Client](https://github.com/xuuhaoo/OkSocket/wiki/)
-* [Kick The Client Offline](https://github.com/xuuhaoo/OkSocket/wiki/)
+* [Listening The Connection](https://github.com/xuuhaoo/OkSocket/wiki/Listening-The-Connection)
+* [Send Data To Client](https://github.com/xuuhaoo/OkSocket/wiki/Send-Data-To-Client)
+* [Received Data From Client](https://github.com/xuuhaoo/OkSocket/wiki/Received-Data-From-Client)
+* [Name Client](https://github.com/xuuhaoo/OkSocket/wiki/Name-Client)
+* [Kick The Client Offline](https://github.com/xuuhaoo/OkSocket/wiki/Kick-The-Client-Offline)
 
 ## Information
-* [Feature]()
-* [What's The Next]()
-* [Q & A]()
-* [About The Author]()
+* [Feature](https://github.com/xuuhaoo/OkSocket/wiki/Feature)
+* [What's The Next](https://github.com/xuuhaoo/OkSocket/wiki/What's-The-Next)
+* [Q & A](https://github.com/xuuhaoo/OkSocket/wiki/Q-&-A)
+* [About The Author](https://github.com/xuuhaoo/OkSocket/wiki/About-The-Author)
