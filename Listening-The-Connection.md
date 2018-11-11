@@ -31,6 +31,7 @@ IServerManager serverManager = register.registerReceiver(new ServerActionAdapter
 ### Then Start Listen
 ```java
  if (!serverManager.isLive()) {
+     //Start listen the specific port
      serverManager.listen();
  }
 ```
