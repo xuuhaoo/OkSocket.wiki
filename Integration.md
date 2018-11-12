@@ -4,14 +4,11 @@
 ```groovy
 allprojects {
     repositories {
-        maven {
-            url 'https://dl.bintray.com/xuuhaoo/maven'
-        }
         jcenter()
     }
 }
 ```
-* <font size=2>Make sure you have already done with put JCenter into repositories blocking in project Gradle files than you need add the following configuration to the module's build.gradle file.</font>
+* <font size=2>Make sure you have already done with put JCenter into repositories blocking in project Gradle files than you need to add the following configuration to the module's build.gradle file.</font>
 
 ```groovy
 dependencies {
