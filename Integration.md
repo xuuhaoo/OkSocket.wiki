@@ -4,6 +4,9 @@
 ```groovy
 allprojects {
     repositories {
+        maven {
+            url 'https://dl.bintray.com/xuuhaoo/maven'
+        }
         jcenter()
     }
 }
