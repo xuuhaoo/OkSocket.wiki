@@ -33,3 +33,7 @@
         //The parameter client is mean which one sends this data.
     }
 ```
+
+- OriginalData
+   - `mHeadBytes` the header you or the server definition
+   - `mBodyBytes` the payload you got from server
