@@ -21,5 +21,4 @@
 * [Kick The Client Offline](https://github.com/xuuhaoo/OkSocket/wiki/Kick-The-Client-Offline)
 
 ## Information
-* [Q & A](https://github.com/xuuhaoo/OkSocket/wiki/Q-&-A)
 * [About The Author](https://github.com/xuuhaoo/OkSocket/wiki/About-The-Author)
