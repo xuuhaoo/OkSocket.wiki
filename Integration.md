@@ -13,9 +13,9 @@ allprojects {
 ```groovy
 dependencies {
 	//Basic Socket client functionality
-	api 'com.tonystark.android:socket:+'//you can specify version
+	api 'com.tonystark.android:socket:latest.release'//you can specify version
 	//If you want to use server functionality, you need to compile the following libraries
-	api 'com.tonystark.android:socket-server:+'//you can specify version
+	api 'com.tonystark.android:socket-server:latest.release'//you can specify version
 }
 ```
 
