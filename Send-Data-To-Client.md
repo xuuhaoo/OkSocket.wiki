@@ -8,7 +8,7 @@
 
 * Send To Some One
 ```java
-    mServerManager.listen();
+    //After listen
     IClientPool pool = mServerManager.getClientPool();
     //The tag you have set.If you never set the tag, the IP address will be the default tag
     IClient client = pool.findByUniqueTag("192.168.1.1");
