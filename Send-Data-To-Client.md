@@ -1,6 +1,6 @@
 * Send To All
 ```java
-    mServerManager.listen();
+    //After listen
     IClientPool pool = mServerManager.getClientPool();
     pool.sendToAll(/* Which will be send */);
 ```
